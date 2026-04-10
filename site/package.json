@@ -1,0 +1,28 @@
+{
+  "name": "finickywhiskers",
+  "version": "0.0.1",
+  "description": "slats has needs",
+  "homepage": "https://github.com/ThorstenHans/finicky-whiskers",
+  "author": {
+    "name": "Akamai Technologies",
+    "email": "info@akamai.com",
+    "url": "https://akamai.com"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "parcel build index.html",
+    "dev": "parcel serve index.html --open",
+    "styles": "sass assets/scss/whiskers.scss assets/css/whiskers.css",
+    "watch": "sass --watch assets/scss/whiskers.scss assets/css/whiskers.css"
+  },
+  "devDependencies": {
+    "@fermyon/styleguide": "^0.1.6",
+    "@parcel/packager-raw-url": "^2.10.2",
+    "@parcel/transformer-webmanifest": "^2.10.2",
+    "nodemon": "^3.0.1",
+    "sass": "^1.66.1"
+  },
+  "dependencies": {
+    "parcel": "^2.10.2"
+  }
+}

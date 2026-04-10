@@ -1,0 +1,20 @@
+[package]
+name = "session"
+authors = ["Thorsten Hans <thorsten.hans@fermyon.com>"]
+description = ""
+version = "0.1.0"
+rust-version = "1.78"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+anyhow = "1"
+rand = "0.9.2"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+spin-sdk = "5.0.0"
+ulid = { version = "1.2.1", features = ["serde"] }
+
+[workspace]
